@@ -46,7 +46,7 @@ $curso = "Aplicaciones en la Nube";
         <h1><?php echo $titulo; ?></h1>
         <h2><?php echo $curso; ?></h2>
 
-        <img src="/img/nube.jpg"
+        <img src="/img/nube.png"
              alt="Computación en la nube">
 
         <p>Bienvenidos a mi aplicación web.</p>
