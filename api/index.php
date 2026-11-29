@@ -33,6 +33,11 @@ $curso = "Aplicaciones en la Nube";
         p {
             color: #555;
         }
+
+        img {
+            width: 80%;
+            border-radius: 15px;
+        }
     </style>
 </head>
 
@@ -41,9 +46,12 @@ $curso = "Aplicaciones en la Nube";
         <h1><?php echo $titulo; ?></h1>
         <h2><?php echo $curso; ?></h2>
 
+        <img src="/img/nube.jpg"
+             alt="Computación en la nube">
+
         <p>Bienvenidos a mi aplicación web.</p>
         <p>Desarrollada con PHP, HTML y CSS.</p>
-        <p>Práctica de despliegue en la nube.</p>
+        <p>Segunda versión en App Engine.</p>
     </div>
 </body>
 </html>
